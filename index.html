@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thynk Logistics</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" sizes="180x180" href="image/apple-touch-icon.png">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #222;
+            line-height: 1.6;
+            background-image: url('image/bg_landing_page.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+        }
+
+        header {
+            background: rgba(34, 34, 34, 0.7);
+            color: #222;
+            padding-top: 30px;
+            min-height: 70px;
+            border-bottom: #ff9000 3px solid;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            -webkit-backdrop-filter: blur(10px); /* Safari support */
+            backdrop-filter: blur(10px); /* Add blur effect */
+        }
+
+        header a {
+            color: #fff;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 16px;
+            transition: color 0.2s;
+        }
+
+        header ul {
+            padding: 0;
+            margin: 0;
+            list-style: none;
+        }
+
+        header ul li {
+            display: inline-block;
+            position: relative;
+            padding: 0 20px 0 20px;
+            vertical-align: middle;
+        }
+
+        header #branding {
+            float: left;
+        }
+
+        header #branding h1 {
+            margin: 0;
+            font-size: 2em;
+            color: #ff9000;
+            letter-spacing: 2px;
+        }
+
+        header nav {
+            float: right;
+            margin-top: 10px;
+            position: relative;
+            z-index: 1100;
+        }
+
+        header .highlight, header .current a {
+            color: #ff9000;
+            font-weight: bold;
+        }
+
+        header a:hover {
+            color: #ff9000;
+            font-weight: bold;
+        }
+
+        nav ul {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 0;
+        }
+
+        nav ul li {
+            display: inline-block;
+            position: relative;
+            padding: 0 20px 0 20px;
+            vertical-align: middle;
+        }
+
+        nav ul li.nav-auth {
+            margin-left: auto;
+            padding: 0;
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            background: none;
+            border: none;
+        }
+
+        .login-button {
+            display: inline-block;
+            padding: 8px 16px;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 0;
+            margin-right: 0;
+            background: #fff;
+            color: #ff9000;
+            text-decoration: none;
+            border: 2px solid #ff9000;
+            transition: background 0.2s, color 0.2s;
+        }
+
+        .login-button.signup {
+            background: #fff;
+            color: #ff9000;
+            border: 2px solid #ff9000;
+        }
+
+        .login-button:hover,
+        .login-button.signup:hover {
+            background: #ff9000;
+            color: #fff;
+        }
+
+        nav ul li.dropdown {
+            position: relative;
+        }
+
+        nav ul .dropdown-menu {
+            display: none;
+            position: absolute;
+            background: #fff;
+            min-width: 200px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.08);
+            z-index: 1000;
+            margin-top: 10px;
+            border-radius: 5px;
+            padding: 0;
+        }
+
+        nav ul .dropdown-menu li {
+            display: block;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav ul .dropdown-menu li a {
+            color: #222;
+            padding: 12px 20px;
+            display: block;
+            text-decoration: none;
+            border-bottom: 1px solid #eee;
+            background: none;
+            transition: background 0.2s, color 0.2s;
+        }
+
+        nav ul .dropdown-menu li:last-child a {
+            border-bottom: none;
+        }
+
+        nav ul li.dropdown.open .dropdown-menu {
+            display: block;
+        }
+
+        nav ul .dropdown-menu li a:hover {
+            background: #ff9000;
+            color: #fff;
+        }
+
+        /* IMPROVED PRESENTATION SECTION FOR TEXT VISIBILITY */
+        #start-presentation {
+            background: rgba(34,34,34,0.75); /* dark overlay for readability */
+            text-align: left;
+            padding: 100px 0;
+            color: #fff;
+            border-radius: 0 0 24px 24px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+        }
+
+        #start-presentation .container {
+            background: rgba(0,0,0,0.35);
+            padding: 40px 32px;
+            border-radius: 18px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.10);
+        }
+
+        #start-presentation h1 {
+            font-size: 4em;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            color: #ff9000;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+        }
+
+        #start-presentation p {
+            font-size: 1.5em;
+            padding: 20px 0 0 0;
+            color: #fff;
+            text-shadow: 1px 1px 6px rgba(0,0,0,0.3);
+        }
+
+        #our-customer {
+            padding: 30px;
+            text-align: center;
+        }
+
+        #our-customer h2 {
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        #our-customer p {
+            font-size: 1.2em;
+        }
+
+        #overcoming-challenges {
+            background: #35424a;
+            text-align: center;
+            padding: 50px 0;
+        }
+
+        #overcoming-challenges h2 {
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            padding: 20px;
+            margin-top: 20px;
+            color: #fff;
+            background-color: black;
+            text-align: center;
+        }
+
+        .next-slide-button {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: #ff9000;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            margin-top: 30px;
+            font-size: 1.2em;
+        }
+
+        .next-slide-button:hover {
+            background-color: #ff7b00;
+        }
+
+        @media (max-width: 900px) {
+            .container {
+                width: 98%;
+            }
+            #start-presentation h1 {
+                font-size: 2.2em;
+            }
+            #start-presentation p {
+                font-size: 1.1em;
+            }
+            #start-presentation .container {
+                padding: 18px 8px;
+            }
+        }
+    </style>
+    <meta http-equiv="Content-Security-Policy" content="default-src *; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' 'unsafe-eval'">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div id="branding">
+                <h1>Thynk</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li class="current"><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="content.html">Content</a></li>
+                    <li class="dropdown">
+                        <a href="#">Menu &#9662;</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="service_description.html">Service Description</a></li>
+                            <li><a href="pricing.html">Pricing</a></li>
+                            <li><a href="contact_us.html">Contact Us</a></li>
+                            <li><a href="faqs.html">FAQs</a></li>
+                            <li><a href="careers.html">Careers</a></li>
+                            <li><a href="blog.html">Blog</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-auth">
+                        <a href="login.php" class="login-button">Login</a>
+                        <a href="choose_role.php" class="login-button signup">Sign Up</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="start-presentation">
+        <div class="container">
+            <h1>Unlimited.<br>Hotel & Restaurant Logistics</h1>
+            <p>
+                Thynk Logistics is dedicated to transforming how hotels and restaurants manage deliveries and supplies. Our platform connects hospitality businesses with reliable logistics solutions, ensuring fresh ingredients, guest amenities, and essential supplies arrive on time, every time. Whether you operate a bustling restaurant or a luxury hotel, our logistics network streamlines your operations, supports your staff, and delights your guests with seamless service. Experience the future of hospitality logistics—where efficiency, reliability, and customer satisfaction are always delivered.
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <p>Larana, Inc., Copyright &copy; 2025</p>
+    </footer>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Close dropdowns when clicking outside
+        document.addEventListener('click', function(e) {
+            document.querySelectorAll('li.dropdown').forEach(function(drop) {
+                drop.classList.remove('open');
+            });
+        });
+
+        // Toggle dropdown on click
+        document.querySelectorAll('li.dropdown > a').forEach(function(drop){
+            drop.addEventListener('click', function(e){
+                e.preventDefault();
+                e.stopPropagation();
+                var parent = this.parentElement;
+                parent.classList.toggle('open');
+            });
+        });
+    });
+
+  
+    </script>
+</body>
+</html>

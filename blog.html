@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Thynk Logistics</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #222;
+            background-image: url('image/bg_landing_page.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        header {
+            background: rgba(255,255,255,0.7);
+            color: #222;
+            padding-top: 30px;
+            min-height: 70px;
+            border-bottom: #ff9000 3px solid;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            -webkit-backdrop-filter: blur(10px);
+            backdrop-filter: blur(10px);
+        }
+       
+        nav {
+            flex: 1 1 auto;
+            margin-top: 10px;
+            position: relative;
+            z-index: 1100;
+        }
+        nav ul {
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 0;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        nav ul li {
+            display: inline-block;
+            position: relative;
+            padding: 0 20px 0 20px;
+            vertical-align: middle;
+        }
+        nav ul li.nav-auth {
+            margin-left: auto;
+            padding: 0;
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            background: none;
+            border: none;
+        }
+       
+        nav ul li.current a {
+            color: #ff9000;
+            font-weight: bold;
+        }
+        nav ul li a {
+            color: #222;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 16px;
+            transition: color 0.2s;
+        }
+        nav ul li a:hover {
+            color: #ff9000;
+            font-weight: bold;
+        }
+        #blog-main {
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 32px rgba(0,0,0,0.18);
+            margin-top: 40px;
+            background: rgba(255,255,255,0.92);
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        #blog-main h1 {
+            font-size: 2.2em;
+            color: #ff9000;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .blog-list {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+        .blog-post {
+            margin-bottom: 28px;
+            background: rgba(255,255,255,0.97);
+            border-radius: 8px;
+            box-shadow: 0 2px 12px rgba(255,144,0,0.07);
+            padding: 18px 22px;
+        }
+        .blog-title {
+            font-weight: bold;
+            color: #35424a;
+            font-size: 1.25em;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .blog-title i {
+            color: #ff9000;
+        }
+        .blog-meta {
+            font-size: 0.95em;
+            color: #888;
+            margin-bottom: 10px;
+        }
+        .blog-desc {
+            color: #444;
+            font-size: 1.05em;
+            margin-bottom: 10px;
+        }
+        .read-more {
+            display: inline-block;
+            padding: 6px 14px;
+            background: #ff9000;
+            color: #fff;
+            border-radius: 6px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: background 0.2s, color 0.2s, transform 0.2s;
+            box-shadow: 0 2px 12px rgba(255,144,0,0.13);
+            font-size: 0.95em;
+        }
+        .read-more:hover {
+            background: #ffaa33;
+            color: #fff;
+            transform: translateY(-2px) scale(1.04);
+        }
+        footer {
+            padding: 20px;
+            margin-top: 40px;
+            color: #fff;
+            background-color: #ff9000;
+            text-align: center;
+            box-shadow: 0 -2px 8px rgba(0,0,0,0.04);
+            border-radius: 0 0 12px 12px;
+        }
+        @media (max-width: 900px) {
+            .container {
+                width: 98%;
+            }
+            #blog-main {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div id="branding">
+                
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="content.html">Content</a></li>
+                    <li><a href="service_description.html">Service Description</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="contact_us.html">Contact Us</a></li>
+                    <li><a href="faqs.html">FAQs</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                    <li class="current"><a href="blog.html">Blog</a></li>
+                    
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <section id="blog-main">
+        <h1>Thynk Logistics Blog: Hotel & Restaurant Logistics</h1>
+        <ul class="blog-list">
+            <li class="blog-post">
+                <div class="blog-title"><i class="fas fa-utensils"></i> How Logistics Powers Restaurant Success</div>
+                <div class="blog-meta">Posted on July 10, 2025 by Admin</div>
+                <div class="blog-desc">Discover how efficient delivery and supply chain management help restaurants serve fresh meals, reduce waste, and delight customers every day.</div>
+                <a href="post_restaurant_success.html" class="read-more">Read More</a>
+            </li>
+            <li class="blog-post">
+                <div class="blog-title"><i class="fas fa-hotel"></i> Hotel Logistics: Enhancing Guest Experience</div>
+                <div class="blog-meta">Posted on June 28, 2025 by Hospitality Team</div>
+                <div class="blog-desc">Explore how timely delivery of amenities, linens, and supplies ensures smooth hotel operations and keeps guests satisfied.</div>
+                <a href="post_hotel_guest_experience.html" class="read-more">Read More</a>
+            </li>
+            <li class="blog-post">
+                <div class="blog-title"><i class="fas fa-truck"></i> Event Logistics for Banquets & Conferences</div>
+                <div class="blog-meta">Posted on June 15, 2025 by Logistics Experts</div>
+                <div class="blog-desc">Learn best practices for managing bulk deliveries and special logistics needs for hotel events, banquets, and restaurant functions.</div>
+                <a href="post_event_logistics.html" class="read-more">Read More</a>
+            </li>
+            <li class="blog-post">
+                <div class="blog-title"><i class="fas fa-shield-alt"></i> Food Safety & Compliance in Hospitality Logistics</div>
+                <div class="blog-meta">Posted on June 1, 2025 by Quality Assurance</div>
+                <div class="blog-desc">Understand the importance of temperature control, safe handling, and compliance for food and guest supplies in hotels and restaurants.</div>
+                <a href="post_food_safety.html" class="read-more">Read More</a>
+            </li>
+            <li class="blog-post">
+                <div class="blog-title"><i class="fas fa-headset"></i> 24/7 Support: Solving Hospitality Logistics Challenges</div>
+                <div class="blog-meta">Posted on May 20, 2025 by Support Team</div>
+                <div class="blog-desc">See how our dedicated support team helps hotels and restaurants resolve urgent logistics issues and keep operations running smoothly.</div>
+                <a href="post_support_challenges.html" class="read-more">Read More</a>
+            </li>
+        </ul>
+    </section>
+    <footer>
+        <p>Thynk Logistics &copy; 2025 &mdash; Delivering Excellence, Every Mile</p>
+    </footer>
+</body>
+</html>

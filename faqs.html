@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQs | Thynk Logistics</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #222;
+            background-image: url('image/bg_landing_page.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        header {
+            background: rgba(255,255,255,0.7);
+            color: #222;
+            padding-top: 30px;
+            min-height: 70px;
+            border-bottom: #ff9000 3px solid;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            -webkit-backdrop-filter: blur(10px);
+            backdrop-filter: blur(10px);
+        }
+       
+        nav {
+            flex: 1 1 auto;
+            margin-top: 10px;
+            position: relative;
+            z-index: 1100;
+        }
+        nav ul {
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 0;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        nav ul li {
+            display: inline-block;
+            position: relative;
+            padding: 0 20px 0 20px;
+            vertical-align: middle;
+        }
+        nav ul li.nav-auth {
+            margin-left: auto;
+            padding: 0;
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            background: none;
+            border: none;
+        }
+        
+        nav ul li a {
+            color: #222;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 16px;
+            transition: color 0.2s;
+        }
+        nav ul li a:hover {
+            color: #ff9000;
+            font-weight: bold;
+        }
+        #faqs-main {
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 32px rgba(0,0,0,0.18);
+            margin-top: 40px;
+            background: rgba(255,255,255,0.92);
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        #faqs-main h1 {
+            font-size: 2.2em;
+            color: #ff9000;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .faq-list {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+        .faq-item {
+            margin-bottom: 28px;
+            background: rgba(255,255,255,0.97);
+            border-radius: 8px;
+            box-shadow: 0 2px 12px rgba(255,144,0,0.07);
+            padding: 18px 22px;
+        }
+        .faq-question {
+            font-weight: bold;
+            color: #35424a;
+            margin-bottom: 10px;
+            font-size: 1.15em;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .faq-question i {
+            color: #ff9000;
+        }
+        .faq-answer {
+            color: #444;
+            font-size: 1.05em;
+        }
+        footer {
+            padding: 20px;
+            margin-top: 40px;
+            color: #fff;
+            background-color: #ff9000;
+            text-align: center;
+            box-shadow: 0 -2px 8px rgba(0,0,0,0.04);
+            border-radius: 0 0 12px 12px;
+        }
+        @media (max-width: 900px) {
+            .container {
+                width: 98%;
+            }
+            #faqs-main {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div id="branding">
+                
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="content.html">Content</a></li>
+                    <li><a href="service_description.html">Service Description</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="contact_us.html">Contact Us</a></li>
+                    <li class="current"><a href="faqs.html">FAQs</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <section id="faqs-main">
+        <h1>Hotel & Restaurant Logistics FAQs</h1>
+        <ul class="faq-list">
+            <li class="faq-item">
+                <div class="faq-question"><i class="fas fa-question-circle"></i> What logistics services do you offer for hotels and restaurants?</div>
+                <div class="faq-answer">Thynk Logistics provides food delivery, supply transport, bulk order handling, guest amenity logistics, and supply chain optimization tailored for hotels and restaurants.</div>
+            </li>
+            <li class="faq-item">
+                <div class="faq-question"><i class="fas fa-question-circle"></i> How do you ensure timely delivery for restaurant orders?</div>
+                <div class="faq-answer">We use real-time tracking, optimized routes, and dedicated delivery teams to guarantee fresh and on-time delivery for every restaurant order.</div>
+            </li>
+            <li class="faq-item">
+                <div class="faq-question"><i class="fas fa-question-circle"></i> Can you handle bulk deliveries for hotel events and banquets?</div>
+                <div class="faq-answer">Yes, we specialize in bulk and event logistics for hotels, including supplies for banquets, conferences, and special occasions.</div>
+            </li>
+            <li class="faq-item">
+                <div class="faq-question"><i class="fas fa-question-circle"></i> What safety measures do you follow for food and guest supplies?</div>
+                <div class="faq-answer">We follow strict food safety protocols, temperature control for perishables, and secure handling for all guest amenities and supplies.</div>
+            </li>
+            <li class="faq-item">
+                <div class="faq-question"><i class="fas fa-question-circle"></i> How do I request a custom logistics solution for my hotel or restaurant?</div>
+                <div class="faq-answer">Visit our <a href="contact_us.html">Contact Us</a> page and fill out the form with your requirements. Our team will get in touch to provide a tailored solution and quote.</div>
+            </li>
+            <li class="faq-item">
+                <div class="faq-question"><i class="fas fa-question-circle"></i> Do you offer 24/7 support for urgent logistics needs?</div>
+                <div class="faq-answer">Yes, our support team is available 24/7 to assist hotels and restaurants with urgent deliveries and logistics issues.</div>
+            </li>
+            <li class="faq-item">
+                <div class="faq-question"><i class="fas fa-question-circle"></i> Can I track my hotel or restaurant delivery in real time?</div>
+                <div class="faq-answer">Absolutely! You will receive a tracking link for every delivery, allowing you to monitor status and estimated arrival times online.</div>
+            </li>
+            <li class="faq-item">
+                <div class="faq-question"><i class="fas fa-question-circle"></i> What payment methods do you accept for hospitality logistics?</div>
+                <div class="faq-answer">We accept major credit cards, bank transfers, and online payment platforms for all hotel and restaurant logistics services.</div>
+            </li>
+        </ul>
+    </section>
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Thynk Logistics. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

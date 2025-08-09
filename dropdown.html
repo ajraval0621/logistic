@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dropdown Test</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        header ul {
+            padding: 0;
+            margin: 0;
+            list-style: none;
+        }
+        header ul li {
+            display: inline-block;
+            position: relative;
+            padding: 0 20px 0 20px;
+            vertical-align: middle;
+        }
+        nav ul .dropdown-menu {
+            display: none;
+            position: absolute;
+            background: #35424a;
+            min-width: 200px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+            z-index: 1000;
+            margin-top: 10px;
+            border-radius: 5px;
+            padding: 0;
+            max-height: 200px;
+            overflow-y: auto;
+        }
+        nav ul li.dropdown.open .dropdown-menu {
+            display: block;
+        }
+        nav ul .dropdown-menu li a {
+            color: #fff;
+            padding: 12px 20px;
+            display: block;
+            text-decoration: none;
+            border-bottom: 1px solid #444;
+            background: none;
+        }
+        nav ul .dropdown-menu li:last-child a {
+            border-bottom: none;
+        }
+        nav ul .dropdown-menu li a:hover {
+            background: #ff9000;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Content</a></li>
+                <li class="dropdown">
+                    <a href="#">Others &#9662;</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">Service Description</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Close dropdowns when clicking outside
+        document.addEventListener('click', function(e) {
+            document.querySelectorAll('li.dropdown').forEach(function(drop) {
+                drop.classList.remove('open');
+            });
+        });
+        // Toggle dropdown on click
+        document.querySelectorAll('li.dropdown > a').forEach(function(drop){
+            drop.addEventListener('click', function(e){
+                e.preventDefault();
+                e.stopPropagation();
+                var parent = this.parentElement;
+                parent.classList.toggle('open');
+            });
+        });
+    });
+    </script>
+</body>
+</html>

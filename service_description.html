@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Description | Thynk Logistics</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #222;
+            background: linear-gradient(120deg, #ccc0c0 0%, #d4c3c3 100%);
+            min-height: 100vh;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+                  
+        }
+       header {
+            background: rgba(255,255,255,0.7);
+            color: #222;
+          
+            padding-top: 10px;
+            min-height: 70px;
+            border-bottom: #ff9000 3px solid;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            -webkit-backdrop-filter: blur(10px);
+            backdrop-filter: blur(10px);
+        }
+        #branding {
+            flex: 0 0 auto;
+        }
+        nav {
+            flex: 1 1 auto;
+            margin-top: 10px;
+            position: relative;
+            z-index: 1100;
+        }
+        nav ul {
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 0;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        nav ul li {
+            display: inline-block;
+            position: relative;
+            padding: 0 20px 0 20px;
+            vertical-align: middle;
+        }
+        nav ul li.nav-auth {
+            margin-left: auto;
+            padding: 0;
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            background: none;
+            border: none;
+        }
+        nav ul li a {
+            color: #222;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 1em;
+            font-weight: 500;
+            transition: color 0.2s;
+            padding: 6px 0;
+            border-bottom: 2px solid transparent;
+        }
+        nav ul li a:hover, nav ul li.current a {
+            color: #ff9000;
+            border-bottom: 2px solid #ff9000;
+        }
+        .nav-auth {
+            margin-left: auto;
+            display: flex;
+            gap: 10px;
+        }
+       
+        main {
+            margin-top: 30px;
+        }
+        .hero {
+            background: rgba(255,255,255,0.92);
+            border-radius: 18px;
+            box-shadow: 0 4px 32px rgba(255,144,0,0.08);
+            padding: 40px 30px 30px 30px;
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero:before {
+            content: "";
+            position: absolute;
+            top: -60px;
+            right: -60px;
+            width: 180px;
+            height: 180px;
+            background: linear-gradient(135deg, #ff9000 0%, #fffbe6 100%);
+            border-radius: 50%;
+            opacity: 0.18;
+            z-index: 0;
+        }
+        .hero h2 {
+            font-size: 2.5em;
+            color: #ff9000;
+            margin-bottom: 18px;
+            position: relative;
+            z-index: 1;
+        }
+        .hero p {
+            font-size: 1.25em;
+            color: #333;
+            margin-bottom: 0;
+            position: relative;
+            z-index: 1;
+        }
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: space-between;
+            margin-bottom: 40px;
+        }
+        .feature-card {
+            flex: 1 1 300px;
+            background: rgba(255,255,255,0.96);
+            border-radius: 12px;
+            box-shadow: 0 2px 16px rgba(255,144,0,0.07);
+            padding: 30px 24px;
+            text-align: center;
+            transition: transform 0.2s, box-shadow 0.2s;
+            position: relative;
+        }
+        .feature-card:hover {
+            transform: translateY(-8px) scale(1.03);
+            box-shadow: 0 8px 32px rgba(255,144,0,0.13);
+        }
+        .feature-card i {
+            font-size: 2.5em;
+            color: #ff9000;
+            margin-bottom: 18px;
+        }
+        .feature-card h3 {
+            font-size: 1.3em;
+            color: #35424a;
+            margin-bottom: 12px;
+        }
+        .feature-card p {
+            color: #444;
+            font-size: 1.05em;
+        }
+        .cta-section {
+            text-align: center;
+            margin: 50px 0 30px 0;
+        }
+        .cta-section a {
+            display: inline-block;
+            padding: 14px 36px;
+            background: #ff9000;
+            color: #fff;
+            border-radius: 8px;
+            font-size: 1.15em;
+            font-weight: bold;
+            text-decoration: none;
+            box-shadow: 0 2px 12px rgba(255,144,0,0.13);
+            transition: background 0.2s, color 0.2s, transform 0.2s;
+        }
+        .cta-section a:hover {
+            background: #ffaa33;
+            color: #fff;
+            transform: translateY(-2px) scale(1.04);
+        }
+        footer {
+            padding: 20px;
+            margin-top: 40px;
+            color: #fff;
+            background-color: #ff9000;
+            text-align: center;
+            box-shadow: 0 -2px 8px rgba(0,0,0,0.04);
+            border-radius: 0 0 12px 12px;
+        }
+        @media (max-width: 900px) {
+            .features {
+                flex-direction: column;
+                gap: 20px;
+            }
+            .container {
+                width: 98%;
+            }
+        }
+        @media (max-width: 600px) {
+            .hero {
+                padding: 25px 8px 18px 8px;
+            }
+            .feature-card {
+                padding: 18px 8px;
+            }
+            .cta-section a {
+                padding: 12px 18px;
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div id="branding">
+               
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="content.html">Content</a></li>
+                    <li class="current"><a href="service_description.html">Service Description</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="contact_us.html">Contact Us</a></li>
+                    <li><a href="faqs.html">FAQs</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                   
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <section class="hero">
+            <h2><i class="fas fa-concierge-bell"></i> Hotel & Restaurant Logistics Services</h2>
+            <p>
+                Thynk Logistics specializes in providing seamless, innovative, and reliable logistics solutions tailored for hotels and restaurants. We ensure your ingredients, supplies, and guest amenities are delivered fresh, on time, and with the highest standards of care—helping you deliver exceptional experiences to your guests and diners.
+            </p>
+        </section>
+        <section class="features">
+            <div class="feature-card">
+                <i class="fas fa-utensils"></i>
+                <h3>Restaurant Food Delivery</h3>
+                <p>
+                    Fast and secure delivery of fresh ingredients, prepared meals, and beverages to restaurants, ensuring quality and safety from kitchen to customer.
+                </p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-hotel"></i>
+                <h3>Hotel Supplies & Guest Amenities</h3>
+                <p>
+                    Reliable logistics for hotel linens, toiletries, cleaning supplies, and guest amenities, supporting smooth hotel operations and guest satisfaction.
+                </p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-truck"></i>
+                <h3>Bulk & Special Deliveries</h3>
+                <p>
+                    Efficient transport of bulk orders, event supplies, and specialty items for banquets, conferences, and special occasions in hotels and restaurants.
+                </p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-route"></i>
+                <h3>Supply Chain Optimization</h3>
+                <p>
+                    End-to-end visibility and route planning for timely, cost-effective deliveries, minimizing delays and maximizing freshness and guest satisfaction.
+                </p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Risk Management & Compliance</h3>
+                <p>
+                    Proactive risk mitigation, food safety compliance, and asset protection to ensure your hotel and restaurant logistics meet industry standards.
+                </p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-headset"></i>
+                <h3>24/7 Hospitality Support</h3>
+                <p>
+                    Dedicated support team available around the clock to resolve logistics issues and keep your hotel or restaurant running smoothly.
+                </p>
+            </div>
+        </section>
+        <section class="cta-section">
+            <a href="contact_us.html"><i class="fas fa-paper-plane"></i> Request a Custom Hotel/Restaurant Quote</a>
+        </section>
+    </main>
+    <footer>
+        <p>Thynk Logistics &copy; 2025 &mdash; Delivering Excellence, Every Mile</p>
+    </footer>
+</body>
+</html>

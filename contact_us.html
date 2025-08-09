@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Thynk Logistics</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #222;
+            background-image: url('image/bg_landing_page.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        header {
+            background: rgba(255,255,255,0.7);
+            color: #222;
+            padding-top: 30px;
+            min-height: 70px;
+            border-bottom: #ff9000 3px solid;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            -webkit-backdrop-filter: blur(10px);
+            backdrop-filter: blur(10px);
+        }
+        #branding {
+            flex: 0 0 auto;
+        }
+       
+        nav {
+            flex: 1 1 auto;
+            margin-top: 10px;
+            position: relative;
+            z-index: 1100;
+        }
+        nav ul {
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 0;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        nav ul li {
+            display: inline-block;
+            position: relative;
+            padding: 0 20px 0 20px;
+            vertical-align: middle;
+        }
+        nav ul li.nav-auth {
+            margin-left: auto;
+            padding: 0;
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            background: none;
+            border: none;
+        }
+       
+        nav ul li.current a {
+            color: #ff9000;
+            font-weight: bold;
+        }
+        nav ul li a {
+            color: #222;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 16px;
+            transition: color 0.2s;
+        }
+        nav ul li a:hover {
+            color: #ff9000;
+            font-weight: bold;
+        }
+        #contact-main {
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 32px rgba(0,0,0,0.18);
+            margin-top: 40px;
+            background: rgba(255,255,255,0.92);
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        #contact-main h1 {
+            font-size: 2.2em;
+            color: #ff9000;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .contact-info {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .contact-info p {
+            font-size: 1.1em;
+            color: #333;
+            margin: 8px 0;
+        }
+        .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: rgba(255,255,255,0.97);
+            padding: 28px 24px;
+            border-radius: 10px;
+            box-shadow: 0 2px 16px rgba(255,144,0,0.07);
+        }
+        .contact-form label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #35424a;
+        }
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 18px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 1em;
+            background: #f9f9f9;
+            resize: vertical;
+        }
+        .contact-form textarea {
+            min-height: 100px;
+        }
+        .contact-form button {
+            background: #ff9000;
+            color: #fff;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 8px;
+            font-size: 1.1em;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 2px 12px rgba(255,144,0,0.13);
+            transition: background 0.2s, color 0.2s, transform 0.2s;
+        }
+        .contact-form button:hover {
+            background: #ffaa33;
+            color: #fff;
+            transform: translateY(-2px) scale(1.04);
+        }
+        .contact-social {
+            text-align: center;
+            margin-top: 24px;
+        }
+        .contact-social a {
+            display: inline-block;
+            margin: 0 10px;
+            color: #ff9000;
+            font-size: 1.7em;
+            transition: color 0.2s;
+        }
+        .contact-social a:hover {
+            color: #ffaa33;
+        }
+        footer {
+            padding: 20px;
+            margin-top: 40px;
+            color: #fff;
+            background-color: #ff9000;
+            text-align: center;
+            box-shadow: 0 -2px 8px rgba(0,0,0,0.04);
+            border-radius: 0 0 12px 12px;
+        }
+        @media (max-width: 900px) {
+            .container {
+                width: 98%;
+            }
+            #contact-main {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div id="branding">
+                
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="content.html">Content</a></li>
+                    <li><a href="service_description.html">Service Description</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li class="current"><a href="contact_us.html">Contact Us</a></li>
+                    <li><a href="faqs.html">FAQs</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                   
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <section id="contact-main">
+        <h1>Contact Us for Hotel & Restaurant Logistics</h1>
+        <div class="contact-info">
+            <p><i class="fas fa-map-marker-alt"></i> 123 Logistics Ave, Metro City, Country</p>
+            <p><i class="fas fa-phone"></i> +1 (800) 555-LOGI</p>
+            <p><i class="fas fa-envelope"></i> support@thynklogistics.com</p>
+            <p>
+                Are you a hotel or restaurant looking for reliable logistics solutions?  
+                Our team specializes in food delivery, supply transport, guest amenities, and event logistics for hospitality businesses.  
+                Fill out the form below and let us know your requirements—whether it's daily deliveries, bulk orders, or custom logistics for your property.  
+                We’ll get back to you with a tailored solution to help your business run smoothly and delight your guests!
+            </p>
+        </div>
+        <form class="contact-form" action="send_message_to_admin.php" method="POST">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message (Please specify if you are a hotel or restaurant and your logistics needs)</label>
+            <textarea id="message" name="message" required></textarea>
+
+            <button type="submit"><i class="fas fa-paper-plane"></i> Send Message</button>
+        </form>
+        <div class="contact-social">
+            <a href="#" title="Facebook"><i class="fab fa-facebook-square"></i></a>
+            <a href="#" title="Twitter"><i class="fab fa-twitter-square"></i></a>
+            <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2023 Thynk Logistics. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

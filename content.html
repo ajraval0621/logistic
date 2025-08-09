@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Content | Thynk Logistics</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #222;
+            line-height: 1.6;
+            background-image: url('image/bg_landing_page.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+        }
+
+       header {
+            background: rgba(34, 34, 34, 0.7);
+            color: #222;
+            padding-top: 30px;
+            min-height: 70px;
+            border-bottom: #ff9000 3px solid;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            -webkit-backdrop-filter: blur(10px); /* Safari support */
+            backdrop-filter: blur(10px); /* Add blur effect */
+        }
+
+        header a {
+            color: #ffff ;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 16px;
+            transition: color 0.2s;
+        }
+
+        header ul {
+            padding: 0;
+            margin: 0;
+            list-style: none;
+        }
+
+        header ul li {
+            display: inline-block;
+            position: relative;
+            padding: 0 20px 0 20px;
+            vertical-align: middle;
+        }
+
+        header #branding {
+            float: left;
+        }
+
+        header #branding h1 {
+            margin: 0;
+            font-size: 2em;
+            color: #ff9000;
+            letter-spacing: 2px;
+        }
+
+        header nav {
+            float: right;
+            margin-top: 10px;
+            position: relative;
+            z-index: 1100;
+        }
+
+        header .highlight, header .current a {
+            color: #ff9000;
+            font-weight: bold;
+        }
+
+        header a:hover {
+            color: #ff9000;
+            font-weight: bold;
+        }
+
+        nav ul {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 0;
+        }
+
+        nav ul li {
+            display: inline-block;
+            position: relative;
+            padding: 0 20px 0 20px;
+            vertical-align: middle;
+        }
+
+        nav ul li.nav-auth {
+            margin-left: auto;
+            padding: 0;
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            background: none;
+            border: none;
+        }
+
+        .login-button {
+            display: inline-block;
+            padding: 8px 16px;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 0;
+            margin-right: 0;
+            background: #fff;
+            color: #ff9000;
+            text-decoration: none;
+            border: 2px solid #ff9000;
+            transition: background 0.2s, color 0.2s;
+        }
+
+        .login-button.signup {
+            background: #fff;
+            color: #ff9000;
+            border: 2px solid #ff9000;
+        }
+
+        .login-button:hover,
+        .login-button.signup:hover {
+            background: #ff9000;
+            color: #fff;
+        }
+
+        nav ul li.dropdown {
+            position: relative;
+        }
+
+        nav ul .dropdown-menu {
+            display: none;
+            position: absolute;
+            background: #fff;
+            min-width: 200px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.08);
+            z-index: 1000;
+            margin-top: 10px;
+            border-radius: 5px;
+            padding: 0;
+        }
+
+        nav ul .dropdown-menu li {
+            display: block;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav ul .dropdown-menu li a {
+            color: #222;
+            padding: 12px 20px;
+            display: block;
+            text-decoration: none;
+            border-bottom: 1px solid #eee;
+            background: none;
+            transition: background 0.2s, color 0.2s;
+        }
+
+        nav ul .dropdown-menu li:last-child a {
+            border-bottom: none;
+        }
+
+        nav ul li.dropdown.open .dropdown-menu {
+            display: block;
+        }
+
+        nav ul .dropdown-menu li a:hover {
+            background: #ff9000;
+            color: #fff;
+        }
+
+        #content-main {
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 32px rgba(0,0,0,0.18);
+            margin-top: 40px;
+            background: rgba(34,34,34,0.75);
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        #content-main h1 {
+            font-size: 2.5em;
+            color: #ff9000;
+            margin-bottom: 20px;
+            text-align: center;
+            text-shadow: white;
+        }
+
+        #content-main p {
+            font-size: 1.15em;
+            margin-bottom: 30px;
+            color:white;
+        }
+
+        .content-section {
+            margin-bottom: 30px;
+            padding: 20px;
+            background-color: rgba(255,255,255,0.85);
+            border-left: 5px solid #ff9000;
+            border-radius: 5px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+
+        .content-section h2 {
+            color: #35424a;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            padding: 20px;
+            margin-top: 20px;
+            color: #fff;
+            background-color: black;
+            text-align: center;
+            box-shadow: 0 -2px 8px rgba(0,0,0,0.04);
+        }
+
+        
+        @media (max-width: 900px) {
+            #content-main {
+                padding: 15px;
+            }
+            .content-section {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div id="branding">
+                <h1>Thynk</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li class="current"><a href="content.html">Content</a></li>
+                    <li class="dropdown">
+                        <a href="#">Menu &#9662;</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="service_description.html">Service Description</a></li>
+                            <li><a href="pricing.html">Pricing</a></li>
+                            <li><a href="contact_us.html">Contact Us</a></li>
+                            <li><a href="faqs.html">FAQs</a></li>
+                            <li><a href="careers.html">Careers</a></li>
+                            <li><a href="blog.html">Blog</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-auth">
+                        <a href="login.php" class="login-button">Login</a>
+                        <a href="choose_role.php" class="login-button signup">Sign Up</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="content-main">
+        <div class="container">
+            <h1>Hotel & Restaurant Logistics Solutions</h1>
+            <p>
+                Discover how Thynk Logistics empowers hotels and restaurants with reliable, efficient, and innovative delivery and supply chain services. Our expertise ensures your guests and customers receive the best experience, whether it's timely food deliveries, inventory management, or specialized logistics for hospitality operations.
+            </p>
+
+            <div class="content-section">
+                <h2>Latest Insights</h2>
+                <ul>
+                    <li><a href="insight_guest_satisfaction_hotels.html" target="_blank" download>How Logistics Drives Guest Satisfaction in Hotels</a></li>
+                    <li><a href="insight_restaurant_delivery_operations.html" target="_blank" download>Best Practices for Restaurant Delivery Operations</a></li>
+                    <li><a href="insight_cold_chain_food_safety.html" target="_blank" download>Cold Chain Solutions for Food Safety</a></li>
+                </ul>
+            </div>
+
+            <div class="content-section">
+                <h2>Resources</h2>
+                <ul>
+                    <li><a href="resource_hotel_logistics_management_guide.html" target="_blank" download>Hotel Logistics Management Guide</a></li>
+                    <li><a href="resource_restaurant_delivery_optimization_tips.html" target="_blank" download>Restaurant Delivery Optimization Tips</a></li>
+                    <li><a href="resource_streamlining_hotel_supplies.html" target="_blank" download>Case Study: Streamlining Hotel Supplies</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Thynk Logistics, Copyright &copy; 2025</p>
+    </footer>
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Close dropdowns when clicking outside
+        document.addEventListener('click', function(e) {
+            document.querySelectorAll('li.dropdown').forEach(function(drop) {
+                drop.classList.remove('open');
+            });
+        });
+        // Toggle dropdown on click
+        document.querySelectorAll('li.dropdown > a').forEach(function(drop){
+            drop.addEventListener('click', function(e){
+                e.preventDefault();
+                e.stopPropagation();
+                var parent = this.parentElement;
+                parent.classList.toggle('open');
+            });
+        });
+    });
+    </script>
+</body>
+</html>
